@@ -1,0 +1,4288 @@
+{
+  "Updated": "2026-12-02",
+  "Note": "Known source relationships; not a server-complete loot table. Historical-only entries are explicitly identified.",
+  "ExcludedRetiredMateria": [
+    5607,
+    5608,
+    5612,
+    5617,
+    5622,
+    5623,
+    5627,
+    5628
+  ],
+  "Scopes": [
+    {
+      "Id": 17836,
+      "Name": "G10 外場寶箱",
+      "Count": 74,
+      "HistoricalOnly": [],
+      "Items": [
+        {
+          "Id": 8,
+          "Name": "Fire Crystal",
+          "EnglishName": "Fire Crystal",
+          "Category": "水晶",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-G10-outdoor",
+            "Teamcraft-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 9,
+          "Name": "Ice Crystal",
+          "EnglishName": "Ice Crystal",
+          "Category": "水晶",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-G10-outdoor",
+            "Teamcraft-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 10,
+          "Name": "Wind Crystal",
+          "EnglishName": "Wind Crystal",
+          "Category": "水晶",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-G10-outdoor",
+            "Teamcraft-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 11,
+          "Name": "Earth Crystal",
+          "EnglishName": "Earth Crystal",
+          "Category": "水晶",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-G10-outdoor",
+            "Teamcraft-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 12,
+          "Name": "Lightning Crystal",
+          "EnglishName": "Lightning Crystal",
+          "Category": "水晶",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-G10-outdoor",
+            "Teamcraft-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 13,
+          "Name": "Water Crystal",
+          "EnglishName": "Water Crystal",
+          "Category": "水晶",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-G10-outdoor",
+            "Teamcraft-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 14,
+          "Name": "Fire Cluster",
+          "EnglishName": "Fire Cluster",
+          "Category": "水晶",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 15,
+          "Name": "Ice Cluster",
+          "EnglishName": "Ice Cluster",
+          "Category": "水晶",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 16,
+          "Name": "Wind Cluster",
+          "EnglishName": "Wind Cluster",
+          "Category": "水晶",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 17,
+          "Name": "Earth Cluster",
+          "EnglishName": "Earth Cluster",
+          "Category": "水晶",
+          "Sources": [
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 18,
+          "Name": "Lightning Cluster",
+          "EnglishName": "Lightning Cluster",
+          "Category": "水晶",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 19,
+          "Name": "Water Cluster",
+          "EnglishName": "Water Cluster",
+          "Category": "水晶",
+          "Sources": [
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 5372,
+          "Name": "Pine Lumber",
+          "EnglishName": "Pine Lumber",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 15981,
+          "Name": "Autumnal Maple Tree",
+          "EnglishName": "Autumnal Maple Tree",
+          "Category": "家具",
+          "Sources": [
+            "Consolegameswiki",
+            "Teamcraft-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 15982,
+          "Name": "Autumnal Ginkgo Tree",
+          "EnglishName": "Autumnal Ginkgo Tree",
+          "Category": "家具",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-G10-outdoor",
+            "Teamcraft-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 15983,
+          "Name": "Maple Leaf Pile",
+          "EnglishName": "Maple Leaf Pile",
+          "Category": "家具",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-G10-outdoor",
+            "Teamcraft-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 15984,
+          "Name": "Ginkgo Leaf Pile",
+          "EnglishName": "Ginkgo Leaf Pile",
+          "Category": "家具",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-G10-outdoor",
+            "Teamcraft-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 17861,
+          "Name": "Navigator's Glory - The Theme of Limsa Lominsa Orchestrion Roll",
+          "EnglishName": "Navigator's Glory - The Theme of Limsa Lominsa Orchestrion Roll",
+          "Category": "樂譜",
+          "Sources": [
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 17862,
+          "Name": "Born of the Boughs - The Theme of Gridania Orchestrion Roll",
+          "EnglishName": "Born of the Boughs - The Theme of Gridania Orchestrion Roll",
+          "Category": "樂譜",
+          "Sources": [
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 17863,
+          "Name": "The Twin Faces of Fate - The Theme of Ul'dah Orchestrion Roll",
+          "EnglishName": "The Twin Faces of Fate - The Theme of Ul'dah Orchestrion Roll",
+          "Category": "樂譜",
+          "Sources": [
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 17985,
+          "Name": "Moai Statue",
+          "EnglishName": "Moai Statue",
+          "Category": "家具",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-G10-outdoor",
+            "Teamcraft-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 18032,
+          "Name": "Stygian Ash",
+          "EnglishName": "Stygian Ash",
+          "Category": "其他",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-G10-outdoor",
+            "Teamcraft-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 19882,
+          "Name": "Competent Craftsman's Tea",
+          "EnglishName": "Competent Craftsman's Tea",
+          "Category": "消耗品",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 19883,
+          "Name": "Commanding Craftsman's Tea",
+          "EnglishName": "Commanding Craftsman's Tea",
+          "Category": "消耗品",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 19884,
+          "Name": "Cunning Craftsman's Tea",
+          "EnglishName": "Cunning Craftsman's Tea",
+          "Category": "消耗品",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 19885,
+          "Name": "Potent Spiritbond Potion",
+          "EnglishName": "Potent Spiritbond Potion",
+          "Category": "消耗品",
+          "Sources": [
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 19886,
+          "Name": "Infusion of Strength",
+          "EnglishName": "Infusion of Strength",
+          "Category": "消耗品",
+          "Sources": [
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 19887,
+          "Name": "Infusion of Dexterity",
+          "EnglishName": "Infusion of Dexterity",
+          "Category": "消耗品",
+          "Sources": [
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 19888,
+          "Name": "Infusion of Vitality",
+          "EnglishName": "Infusion of Vitality",
+          "Category": "消耗品",
+          "Sources": [
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 19889,
+          "Name": "Infusion of Intelligence",
+          "EnglishName": "Infusion of Intelligence",
+          "Category": "消耗品",
+          "Sources": [
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 19890,
+          "Name": "Infusion of Mind",
+          "EnglishName": "Infusion of Mind",
+          "Category": "消耗品",
+          "Sources": [
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 19891,
+          "Name": "Grade 1 Reisui of Strength",
+          "EnglishName": "Grade 1 Reisui of Strength",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 19892,
+          "Name": "Grade 1 Reisui of Dexterity",
+          "EnglishName": "Grade 1 Reisui of Dexterity",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 19893,
+          "Name": "Grade 1 Reisui of Vitality",
+          "EnglishName": "Grade 1 Reisui of Vitality",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 19894,
+          "Name": "Grade 1 Reisui of Intelligence",
+          "EnglishName": "Grade 1 Reisui of Intelligence",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 19895,
+          "Name": "Grade 1 Reisui of Mind",
+          "EnglishName": "Grade 1 Reisui of Mind",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 19901,
+          "Name": "Enchanted Koppranickel Ink",
+          "EnglishName": "Enchanted Koppranickel Ink",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 19902,
+          "Name": "Enchanted Durium Ink",
+          "EnglishName": "Enchanted Durium Ink",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 19904,
+          "Name": "Growth Formula Eta",
+          "EnglishName": "Growth Formula Eta",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 19906,
+          "Name": "Beetle Glue",
+          "EnglishName": "Beetle Glue",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 19919,
+          "Name": "Muud Suud Horn",
+          "EnglishName": "Muud Suud Horn",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 19921,
+          "Name": "Dzo Horn",
+          "EnglishName": "Dzo Horn",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 19925,
+          "Name": "Beech Lumber",
+          "EnglishName": "Beech Lumber",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 19926,
+          "Name": "Larch Lumber",
+          "EnglishName": "Larch Lumber",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 19927,
+          "Name": "Persimmon Lumber",
+          "EnglishName": "Persimmon Lumber",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 19938,
+          "Name": "Koppranickel Nugget",
+          "EnglishName": "Koppranickel Nugget",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 19939,
+          "Name": "High Steel Nugget",
+          "EnglishName": "High Steel Nugget",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 19940,
+          "Name": "Koppranickel Ingot",
+          "EnglishName": "Koppranickel Ingot",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 19941,
+          "Name": "High Steel Ingot",
+          "EnglishName": "High Steel Ingot",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 19942,
+          "Name": "Durium Nugget",
+          "EnglishName": "Durium Nugget",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 19943,
+          "Name": "Oroshigane Ingot",
+          "EnglishName": "Oroshigane Ingot",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 19945,
+          "Name": "Tama-hagane Ingot",
+          "EnglishName": "Tama-hagane Ingot",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 19962,
+          "Name": "Triphane",
+          "EnglishName": "Triphane",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 19963,
+          "Name": "Kyanite",
+          "EnglishName": "Kyanite",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 19964,
+          "Name": "Star Spinel",
+          "EnglishName": "Star Spinel",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 19974,
+          "Name": "Bloodhempen Cloth",
+          "EnglishName": "Bloodhempen Cloth",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 19975,
+          "Name": "Bloodhempen Yarn",
+          "EnglishName": "Bloodhempen Yarn",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 19977,
+          "Name": "Ruby Cotton Cloth",
+          "EnglishName": "Ruby Cotton Cloth",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 19978,
+          "Name": "Ruby Cotton Yarn",
+          "EnglishName": "Ruby Cotton Yarn",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 19980,
+          "Name": "Kudzu Cloth",
+          "EnglishName": "Kudzu Cloth",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 19981,
+          "Name": "Kudzu Thread",
+          "EnglishName": "Kudzu Thread",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 19984,
+          "Name": "Worsted Yarn",
+          "EnglishName": "Worsted Yarn",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 19993,
+          "Name": "Gagana Leather",
+          "EnglishName": "Gagana Leather",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 19994,
+          "Name": "Gyuki Leather",
+          "EnglishName": "Gyuki Leather",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 19995,
+          "Name": "Tiger Leather",
+          "EnglishName": "Tiger Leather",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 20008,
+          "Name": "Slate Whetstone",
+          "EnglishName": "Slate Whetstone",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 20270,
+          "Name": "Nagxian Silk",
+          "EnglishName": "Nagxian Silk",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 20271,
+          "Name": "Ratanhia Leaves",
+          "EnglishName": "Ratanhia Leaves",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 20272,
+          "Name": "Taoist's Wool",
+          "EnglishName": "Taoist's Wool",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 20273,
+          "Name": "Nagxian Leather",
+          "EnglishName": "Nagxian Leather",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 20537,
+          "Name": "Wind-up Namazu",
+          "EnglishName": "Wind-up Namazu",
+          "Category": "寵物",
+          "Sources": [
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 21205,
+          "Name": "Hannish Wool",
+          "EnglishName": "Hannish Wool",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 21206,
+          "Name": "Thavnairian Wool",
+          "EnglishName": "Thavnairian Wool",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-G10-outdoor"
+          ]
+        },
+        {
+          "Id": 24804,
+          "Name": "Waterproof Cloth",
+          "EnglishName": "Waterproof Cloth",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Teamcraft-G10-outdoor"
+          ]
+        }
+      ]
+    },
+    {
+      "Id": 55002,
+      "Name": "the Lost Canals of Uznair",
+      "Count": 142,
+      "HistoricalOnly": [
+        8,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        19882,
+        19883,
+        19884,
+        19885,
+        19890,
+        19906,
+        19909,
+        19919,
+        19928,
+        19938,
+        19942,
+        19962,
+        19974,
+        19994,
+        20009
+      ],
+      "Items": [
+        {
+          "Id": 8,
+          "Name": "Fire Crystal",
+          "EnglishName": "Fire Crystal",
+          "Category": "水晶",
+          "Sources": [
+            "FF14house-4.05-4721"
+          ]
+        },
+        {
+          "Id": 10,
+          "Name": "Wind Crystal",
+          "EnglishName": "Wind Crystal",
+          "Category": "水晶",
+          "Sources": [
+            "FF14house-4.05-4759"
+          ]
+        },
+        {
+          "Id": 11,
+          "Name": "Earth Crystal",
+          "EnglishName": "Earth Crystal",
+          "Category": "水晶",
+          "Sources": [
+            "FF14house-4.05-4759"
+          ]
+        },
+        {
+          "Id": 13,
+          "Name": "Water Crystal",
+          "EnglishName": "Water Crystal",
+          "Category": "水晶",
+          "Sources": [
+            "FF14house-4.05-4721"
+          ]
+        },
+        {
+          "Id": 14,
+          "Name": "Fire Cluster",
+          "EnglishName": "Fire Cluster",
+          "Category": "水晶",
+          "Sources": [
+            "FF14house-4.05-4721",
+            "FF14house-4.05-4744",
+            "FF14house-4.05-4759"
+          ]
+        },
+        {
+          "Id": 15,
+          "Name": "Ice Cluster",
+          "EnglishName": "Ice Cluster",
+          "Category": "水晶",
+          "Sources": [
+            "FF14house-4.05-4721",
+            "FF14house-4.05-4744",
+            "FF14house-4.05-4759"
+          ]
+        },
+        {
+          "Id": 16,
+          "Name": "Wind Cluster",
+          "EnglishName": "Wind Cluster",
+          "Category": "水晶",
+          "Sources": [
+            "FF14house-4.05-4721",
+            "FF14house-4.05-4744",
+            "FF14house-4.05-4759"
+          ]
+        },
+        {
+          "Id": 17,
+          "Name": "Earth Cluster",
+          "EnglishName": "Earth Cluster",
+          "Category": "水晶",
+          "Sources": [
+            "FF14house-4.05-4721",
+            "FF14house-4.05-4759"
+          ]
+        },
+        {
+          "Id": 18,
+          "Name": "Lightning Cluster",
+          "EnglishName": "Lightning Cluster",
+          "Category": "水晶",
+          "Sources": [
+            "FF14house-4.05-4721",
+            "FF14house-4.05-4744",
+            "FF14house-4.05-4759"
+          ]
+        },
+        {
+          "Id": 19,
+          "Name": "Water Cluster",
+          "EnglishName": "Water Cluster",
+          "Category": "水晶",
+          "Sources": [
+            "FF14house-4.05-4721",
+            "FF14house-4.05-4759"
+          ]
+        },
+        {
+          "Id": 5632,
+          "Name": "Piety Materia IV",
+          "EnglishName": "Piety Materia IV",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 5633,
+          "Name": "Piety Materia V",
+          "EnglishName": "Piety Materia V",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki",
+            "FF14house-4.05-4721",
+            "FF14house-4.05-4744",
+            "FF14house-4.05-4759"
+          ]
+        },
+        {
+          "Id": 5667,
+          "Name": "Heavens' Eye Materia IV",
+          "EnglishName": "Heavens' Eye Materia IV",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 5668,
+          "Name": "Heavens' Eye Materia V",
+          "EnglishName": "Heavens' Eye Materia V",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki",
+            "FF14house-4.05-4744",
+            "FF14house-4.05-4759"
+          ]
+        },
+        {
+          "Id": 5672,
+          "Name": "Savage Aim Materia IV",
+          "EnglishName": "Savage Aim Materia IV",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki",
+            "FF14house-4.05-4721"
+          ]
+        },
+        {
+          "Id": 5673,
+          "Name": "Savage Aim Materia V",
+          "EnglishName": "Savage Aim Materia V",
+          "Category": "魔晶石",
+          "Sources": [
+            "Community-observed-2026-12-02",
+            "Consolegameswiki",
+            "FF14house-4.05-4744",
+            "FF14house-4.05-4759"
+          ]
+        },
+        {
+          "Id": 5677,
+          "Name": "Savage Might Materia IV",
+          "EnglishName": "Savage Might Materia IV",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki",
+            "FF14house-4.05-4721",
+            "FF14house-4.05-4759"
+          ]
+        },
+        {
+          "Id": 5678,
+          "Name": "Savage Might Materia V",
+          "EnglishName": "Savage Might Materia V",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki",
+            "FF14house-4.05-4744"
+          ]
+        },
+        {
+          "Id": 5682,
+          "Name": "Battledance Materia IV",
+          "EnglishName": "Battledance Materia IV",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 5683,
+          "Name": "Battledance Materia V",
+          "EnglishName": "Battledance Materia V",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki",
+            "FF14house-4.05-4721",
+            "FF14house-4.05-4744"
+          ]
+        },
+        {
+          "Id": 5687,
+          "Name": "Gatherer's Guerdon Materia IV",
+          "EnglishName": "Gatherer's Guerdon Materia IV",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki",
+            "FF14house-4.05-4759"
+          ]
+        },
+        {
+          "Id": 5688,
+          "Name": "Gatherer's Guerdon Materia V",
+          "EnglishName": "Gatherer's Guerdon Materia V",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki",
+            "FF14house-4.05-4721"
+          ]
+        },
+        {
+          "Id": 5692,
+          "Name": "Gatherer's Guile Materia IV",
+          "EnglishName": "Gatherer's Guile Materia IV",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki",
+            "FF14house-4.05-4744"
+          ]
+        },
+        {
+          "Id": 5693,
+          "Name": "Gatherer's Guile Materia V",
+          "EnglishName": "Gatherer's Guile Materia V",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 5697,
+          "Name": "Gatherer's Grasp Materia IV",
+          "EnglishName": "Gatherer's Grasp Materia IV",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 5698,
+          "Name": "Gatherer's Grasp Materia V",
+          "EnglishName": "Gatherer's Grasp Materia V",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki",
+            "FF14house-4.05-4721"
+          ]
+        },
+        {
+          "Id": 5702,
+          "Name": "Craftsman's Competence Materia IV",
+          "EnglishName": "Craftsman's Competence Materia IV",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki",
+            "FF14house-4.05-4759"
+          ]
+        },
+        {
+          "Id": 5703,
+          "Name": "Craftsman's Competence Materia V",
+          "EnglishName": "Craftsman's Competence Materia V",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 5707,
+          "Name": "Craftsman's Cunning Materia IV",
+          "EnglishName": "Craftsman's Cunning Materia IV",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki",
+            "FF14house-4.05-4721"
+          ]
+        },
+        {
+          "Id": 5708,
+          "Name": "Craftsman's Cunning Materia V",
+          "EnglishName": "Craftsman's Cunning Materia V",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 5712,
+          "Name": "Craftsman's Command Materia IV",
+          "EnglishName": "Craftsman's Command Materia IV",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki",
+            "FF14house-4.05-4759"
+          ]
+        },
+        {
+          "Id": 5713,
+          "Name": "Craftsman's Command Materia V",
+          "EnglishName": "Craftsman's Command Materia V",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 5717,
+          "Name": "Quickarm Materia IV",
+          "EnglishName": "Quickarm Materia IV",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 5718,
+          "Name": "Quickarm Materia V",
+          "EnglishName": "Quickarm Materia V",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki",
+            "FF14house-4.05-4721",
+            "FF14house-4.05-4744",
+            "FF14house-4.05-4759"
+          ]
+        },
+        {
+          "Id": 5722,
+          "Name": "Quicktongue Materia IV",
+          "EnglishName": "Quicktongue Materia IV",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 5723,
+          "Name": "Quicktongue Materia V",
+          "EnglishName": "Quicktongue Materia V",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki",
+            "FF14house-4.05-4721",
+            "FF14house-4.05-4744"
+          ]
+        },
+        {
+          "Id": 15981,
+          "Name": "Autumnal Maple Tree",
+          "EnglishName": "Autumnal Maple Tree",
+          "Category": "家具",
+          "Sources": [
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 15983,
+          "Name": "Maple Leaf Pile",
+          "EnglishName": "Maple Leaf Pile",
+          "Category": "家具",
+          "Sources": [
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 17861,
+          "Name": "Navigator's Glory - The Theme of Limsa Lominsa Orchestrion Roll",
+          "EnglishName": "Navigator's Glory - The Theme of Limsa Lominsa Orchestrion Roll",
+          "Category": "樂譜",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55002",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 17862,
+          "Name": "Born of the Boughs - The Theme of Gridania Orchestrion Roll",
+          "EnglishName": "Born of the Boughs - The Theme of Gridania Orchestrion Roll",
+          "Category": "樂譜",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55002",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 17863,
+          "Name": "The Twin Faces of Fate - The Theme of Ul'dah Orchestrion Roll",
+          "EnglishName": "The Twin Faces of Fate - The Theme of Ul'dah Orchestrion Roll",
+          "Category": "樂譜",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55002",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 17978,
+          "Name": "Matanga Lamp",
+          "EnglishName": "Matanga Lamp",
+          "Category": "家具",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55002",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 18011,
+          "Name": "Piety Materia VI",
+          "EnglishName": "Piety Materia VI",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 18018,
+          "Name": "Heavens' Eye Materia VI",
+          "EnglishName": "Heavens' Eye Materia VI",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 18019,
+          "Name": "Savage Aim Materia VI",
+          "EnglishName": "Savage Aim Materia VI",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 18020,
+          "Name": "Savage Might Materia VI",
+          "EnglishName": "Savage Might Materia VI",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 18021,
+          "Name": "Battledance Materia VI",
+          "EnglishName": "Battledance Materia VI",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 18022,
+          "Name": "Gatherer's Guerdon Materia VI",
+          "EnglishName": "Gatherer's Guerdon Materia VI",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 18023,
+          "Name": "Gatherer's Guile Materia VI",
+          "EnglishName": "Gatherer's Guile Materia VI",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 18024,
+          "Name": "Gatherer's Grasp Materia VI",
+          "EnglishName": "Gatherer's Grasp Materia VI",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 18025,
+          "Name": "Craftsman's Competence Materia VI",
+          "EnglishName": "Craftsman's Competence Materia VI",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 18026,
+          "Name": "Craftsman's Cunning Materia VI",
+          "EnglishName": "Craftsman's Cunning Materia VI",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 18027,
+          "Name": "Craftsman's Command Materia VI",
+          "EnglishName": "Craftsman's Command Materia VI",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 18028,
+          "Name": "Quickarm Materia VI",
+          "EnglishName": "Quickarm Materia VI",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 18029,
+          "Name": "Quicktongue Materia VI",
+          "EnglishName": "Quicktongue Materia VI",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 18030,
+          "Name": "Cracked Cluster",
+          "EnglishName": "Cracked Cluster",
+          "Category": "其他",
+          "Sources": [
+            "Consolegameswiki",
+            "FF14house-4.05-4721",
+            "FF14house-4.05-4744",
+            "FF14house-4.05-4759",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 19770,
+          "Name": "Timeworn Thief's Map",
+          "EnglishName": "Timeworn Thief's Map",
+          "Category": "地圖",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55002",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 19882,
+          "Name": "Competent Craftsman's Tea",
+          "EnglishName": "Competent Craftsman's Tea",
+          "Category": "消耗品",
+          "Sources": [
+            "FF14house-4.05-4721",
+            "FF14house-4.05-4744"
+          ]
+        },
+        {
+          "Id": 19883,
+          "Name": "Commanding Craftsman's Tea",
+          "EnglishName": "Commanding Craftsman's Tea",
+          "Category": "消耗品",
+          "Sources": [
+            "FF14house-4.05-4721",
+            "FF14house-4.05-4759"
+          ]
+        },
+        {
+          "Id": 19884,
+          "Name": "Cunning Craftsman's Tea",
+          "EnglishName": "Cunning Craftsman's Tea",
+          "Category": "消耗品",
+          "Sources": [
+            "FF14house-4.05-4721",
+            "FF14house-4.05-4744",
+            "FF14house-4.05-4759"
+          ]
+        },
+        {
+          "Id": 19885,
+          "Name": "Potent Spiritbond Potion",
+          "EnglishName": "Potent Spiritbond Potion",
+          "Category": "消耗品",
+          "Sources": [
+            "FF14house-4.05-4759"
+          ]
+        },
+        {
+          "Id": 19890,
+          "Name": "Infusion of Mind",
+          "EnglishName": "Infusion of Mind",
+          "Category": "消耗品",
+          "Sources": [
+            "FF14house-4.05-4721"
+          ]
+        },
+        {
+          "Id": 19891,
+          "Name": "Grade 1 Reisui of Strength",
+          "EnglishName": "Grade 1 Reisui of Strength",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "FF14house-4.05-4744",
+            "FF14house-4.05-4759"
+          ]
+        },
+        {
+          "Id": 19892,
+          "Name": "Grade 1 Reisui of Dexterity",
+          "EnglishName": "Grade 1 Reisui of Dexterity",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "FF14house-4.05-4744"
+          ]
+        },
+        {
+          "Id": 19893,
+          "Name": "Grade 1 Reisui of Vitality",
+          "EnglishName": "Grade 1 Reisui of Vitality",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 19894,
+          "Name": "Grade 1 Reisui of Intelligence",
+          "EnglishName": "Grade 1 Reisui of Intelligence",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "FF14house-4.05-4721",
+            "FF14house-4.05-4744",
+            "FF14house-4.05-4759"
+          ]
+        },
+        {
+          "Id": 19895,
+          "Name": "Grade 1 Reisui of Mind",
+          "EnglishName": "Grade 1 Reisui of Mind",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "FF14house-4.05-4721",
+            "FF14house-4.05-4744"
+          ]
+        },
+        {
+          "Id": 19901,
+          "Name": "Enchanted Koppranickel Ink",
+          "EnglishName": "Enchanted Koppranickel Ink",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "FF14house-4.05-4759"
+          ]
+        },
+        {
+          "Id": 19902,
+          "Name": "Enchanted Durium Ink",
+          "EnglishName": "Enchanted Durium Ink",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "FF14house-4.05-4759"
+          ]
+        },
+        {
+          "Id": 19904,
+          "Name": "Growth Formula Eta",
+          "EnglishName": "Growth Formula Eta",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "FF14house-4.05-4721",
+            "FF14house-4.05-4744",
+            "FF14house-4.05-4759",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 19906,
+          "Name": "Beetle Glue",
+          "EnglishName": "Beetle Glue",
+          "Category": "素材",
+          "Sources": [
+            "FF14house-4.05-4721"
+          ]
+        },
+        {
+          "Id": 19909,
+          "Name": "Persimmon Tannin",
+          "EnglishName": "Persimmon Tannin",
+          "Category": "素材",
+          "Sources": [
+            "FF14house-4.05-4721"
+          ]
+        },
+        {
+          "Id": 19919,
+          "Name": "Muud Suud Horn",
+          "EnglishName": "Muud Suud Horn",
+          "Category": "素材",
+          "Sources": [
+            "FF14house-4.05-4744"
+          ]
+        },
+        {
+          "Id": 19920,
+          "Name": "Gazelle Horn",
+          "EnglishName": "Gazelle Horn",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 19923,
+          "Name": "Bombfish Spine",
+          "EnglishName": "Bombfish Spine",
+          "Category": "素材",
+          "Sources": [
+            "Community-observed-2026-12-02",
+            "Consolegameswiki",
+            "FF14house-4.05-4744"
+          ]
+        },
+        {
+          "Id": 19924,
+          "Name": "Rhino Beetle Carapace",
+          "EnglishName": "Rhino Beetle Carapace",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "FF14house-4.05-4759"
+          ]
+        },
+        {
+          "Id": 19925,
+          "Name": "Beech Lumber",
+          "EnglishName": "Beech Lumber",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "FF14house-4.05-4759"
+          ]
+        },
+        {
+          "Id": 19926,
+          "Name": "Larch Lumber",
+          "EnglishName": "Larch Lumber",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "FF14house-4.05-4744"
+          ]
+        },
+        {
+          "Id": 19928,
+          "Name": "Zelkova Lumber",
+          "EnglishName": "Zelkova Lumber",
+          "Category": "素材",
+          "Sources": [
+            "FF14house-4.05-4721"
+          ]
+        },
+        {
+          "Id": 19938,
+          "Name": "Koppranickel Nugget",
+          "EnglishName": "Koppranickel Nugget",
+          "Category": "素材",
+          "Sources": [
+            "FF14house-4.05-4744",
+            "FF14house-4.05-4759"
+          ]
+        },
+        {
+          "Id": 19939,
+          "Name": "High Steel Nugget",
+          "EnglishName": "High Steel Nugget",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 19940,
+          "Name": "Koppranickel Ingot",
+          "EnglishName": "Koppranickel Ingot",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "FF14house-4.05-4759"
+          ]
+        },
+        {
+          "Id": 19941,
+          "Name": "High Steel Ingot",
+          "EnglishName": "High Steel Ingot",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "FF14house-4.05-4721"
+          ]
+        },
+        {
+          "Id": 19942,
+          "Name": "Durium Nugget",
+          "EnglishName": "Durium Nugget",
+          "Category": "素材",
+          "Sources": [
+            "FF14house-4.05-4759"
+          ]
+        },
+        {
+          "Id": 19947,
+          "Name": "Molybdenum Ingot",
+          "EnglishName": "Molybdenum Ingot",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 19962,
+          "Name": "Triphane",
+          "EnglishName": "Triphane",
+          "Category": "素材",
+          "Sources": [
+            "FF14house-4.05-4721"
+          ]
+        },
+        {
+          "Id": 19963,
+          "Name": "Kyanite",
+          "EnglishName": "Kyanite",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "FF14house-4.05-4744"
+          ]
+        },
+        {
+          "Id": 19966,
+          "Name": "Imperial Jade",
+          "EnglishName": "Imperial Jade",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 19974,
+          "Name": "Bloodhempen Cloth",
+          "EnglishName": "Bloodhempen Cloth",
+          "Category": "素材",
+          "Sources": [
+            "FF14house-4.05-4744"
+          ]
+        },
+        {
+          "Id": 19975,
+          "Name": "Bloodhempen Yarn",
+          "EnglishName": "Bloodhempen Yarn",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "FF14house-4.05-4721",
+            "FF14house-4.05-4759"
+          ]
+        },
+        {
+          "Id": 19977,
+          "Name": "Ruby Cotton Cloth",
+          "EnglishName": "Ruby Cotton Cloth",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "FF14house-4.05-4721",
+            "FF14house-4.05-4759"
+          ]
+        },
+        {
+          "Id": 19978,
+          "Name": "Ruby Cotton Yarn",
+          "EnglishName": "Ruby Cotton Yarn",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "FF14house-4.05-4721",
+            "FF14house-4.05-4744"
+          ]
+        },
+        {
+          "Id": 19981,
+          "Name": "Kudzu Thread",
+          "EnglishName": "Kudzu Thread",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 19987,
+          "Name": "Twinsilk",
+          "EnglishName": "Twinsilk",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 19994,
+          "Name": "Gyuki Leather",
+          "EnglishName": "Gyuki Leather",
+          "Category": "素材",
+          "Sources": [
+            "FF14house-4.05-4721",
+            "FF14house-4.05-4744",
+            "FF14house-4.05-4759"
+          ]
+        },
+        {
+          "Id": 19996,
+          "Name": "Marid Leather",
+          "EnglishName": "Marid Leather",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 20008,
+          "Name": "Slate Whetstone",
+          "EnglishName": "Slate Whetstone",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "FF14house-4.05-4721",
+            "FF14house-4.05-4744"
+          ]
+        },
+        {
+          "Id": 20009,
+          "Name": "Schorl",
+          "EnglishName": "Schorl",
+          "Category": "素材",
+          "Sources": [
+            "FF14house-4.05-4721",
+            "FF14house-4.05-4759"
+          ]
+        },
+        {
+          "Id": 20270,
+          "Name": "Nagxian Silk",
+          "EnglishName": "Nagxian Silk",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 20271,
+          "Name": "Ratanhia Leaves",
+          "EnglishName": "Ratanhia Leaves",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 20272,
+          "Name": "Taoist's Wool",
+          "EnglishName": "Taoist's Wool",
+          "Category": "素材",
+          "Sources": [
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 20273,
+          "Name": "Nagxian Leather",
+          "EnglishName": "Nagxian Leather",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 20537,
+          "Name": "Wind-up Namazu",
+          "EnglishName": "Wind-up Namazu",
+          "Category": "寵物",
+          "Sources": [
+            "Consolegameswiki",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 21205,
+          "Name": "Hannish Wool",
+          "EnglishName": "Hannish Wool",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 21206,
+          "Name": "Thavnairian Wool",
+          "EnglishName": "Thavnairian Wool",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 21280,
+          "Name": "Crimson Sunrise Orchestrion Roll",
+          "EnglishName": "Crimson Sunrise Orchestrion Roll",
+          "Category": "樂譜",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55002"
+          ]
+        },
+        {
+          "Id": 21283,
+          "Name": "A Father's Pride Orchestrion Roll",
+          "EnglishName": "A Father's Pride Orchestrion Roll",
+          "Category": "樂譜",
+          "Sources": [
+            "Huiji-55002"
+          ]
+        },
+        {
+          "Id": 22463,
+          "Name": "Holy Linen",
+          "EnglishName": "Holy Linen",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55002",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 22464,
+          "Name": "Ala Mhigan Weave",
+          "EnglishName": "Ala Mhigan Weave",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55002"
+          ]
+        },
+        {
+          "Id": 23375,
+          "Name": "Cloth Cointe Quaint",
+          "EnglishName": "Cloth Cointe Quaint",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-55002",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 23376,
+          "Name": "Leather Cointe Quaint",
+          "EnglishName": "Leather Cointe Quaint",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55002"
+          ]
+        },
+        {
+          "Id": 23878,
+          "Name": "Little Chef's Playset",
+          "EnglishName": "Little Chef's Playset",
+          "Category": "家具",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55002",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 23897,
+          "Name": "Birdbath",
+          "EnglishName": "Birdbath",
+          "Category": "家具",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55002",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 23899,
+          "Name": "Brick Garden Circle",
+          "EnglishName": "Brick Garden Circle",
+          "Category": "家具",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55002"
+          ]
+        },
+        {
+          "Id": 23901,
+          "Name": "Divine Chandelier",
+          "EnglishName": "Divine Chandelier",
+          "Category": "家具",
+          "Sources": [
+            "Consolegameswiki",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 24002,
+          "Name": "Capybara Pup",
+          "EnglishName": "Capybara Pup",
+          "Category": "寵物",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55002",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 24222,
+          "Name": "Ballroom Etiquette - Scholarly Certitude",
+          "EnglishName": "Ballroom Etiquette - Scholarly Certitude",
+          "Category": "外觀／動作",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55002",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 24244,
+          "Name": "Procoptodon Skin",
+          "EnglishName": "Procoptodon Skin",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-55002"
+          ]
+        },
+        {
+          "Id": 24245,
+          "Name": "Gyr Abanian Carbon Rods",
+          "EnglishName": "Gyr Abanian Carbon Rods",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-55002"
+          ]
+        },
+        {
+          "Id": 24246,
+          "Name": "Tatara Iron Sand",
+          "EnglishName": "Tatara Iron Sand",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-55002"
+          ]
+        },
+        {
+          "Id": 24247,
+          "Name": "Stardust Cotton Yarn",
+          "EnglishName": "Stardust Cotton Yarn",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-55002"
+          ]
+        },
+        {
+          "Id": 24248,
+          "Name": "Gyr Abanian Wax",
+          "EnglishName": "Gyr Abanian Wax",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-55002"
+          ]
+        },
+        {
+          "Id": 24249,
+          "Name": "High-gloss Urushi",
+          "EnglishName": "High-gloss Urushi",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-55002"
+          ]
+        },
+        {
+          "Id": 24250,
+          "Name": "Chigusa Ingot",
+          "EnglishName": "Chigusa Ingot",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-55002"
+          ]
+        },
+        {
+          "Id": 24251,
+          "Name": "Evergleam Ingot",
+          "EnglishName": "Evergleam Ingot",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-55002"
+          ]
+        },
+        {
+          "Id": 24252,
+          "Name": "Urunday Lumber",
+          "EnglishName": "Urunday Lumber",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-55002"
+          ]
+        },
+        {
+          "Id": 24253,
+          "Name": "Procoptodon Leather",
+          "EnglishName": "Procoptodon Leather",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-55002"
+          ]
+        },
+        {
+          "Id": 24254,
+          "Name": "Stardust Cotton Cloth",
+          "EnglishName": "Stardust Cotton Cloth",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-55002"
+          ]
+        },
+        {
+          "Id": 24256,
+          "Name": "Grade 4 Reisui of Strength",
+          "EnglishName": "Grade 4 Reisui of Strength",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-55002"
+          ]
+        },
+        {
+          "Id": 24257,
+          "Name": "Grade 4 Reisui of Dexterity",
+          "EnglishName": "Grade 4 Reisui of Dexterity",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-55002"
+          ]
+        },
+        {
+          "Id": 24258,
+          "Name": "Grade 4 Reisui of Vitality",
+          "EnglishName": "Grade 4 Reisui of Vitality",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-55002"
+          ]
+        },
+        {
+          "Id": 24259,
+          "Name": "Grade 4 Reisui of Intelligence",
+          "EnglishName": "Grade 4 Reisui of Intelligence",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-55002"
+          ]
+        },
+        {
+          "Id": 24260,
+          "Name": "Grade 4 Reisui of Mind",
+          "EnglishName": "Grade 4 Reisui of Mind",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-55002"
+          ]
+        },
+        {
+          "Id": 24261,
+          "Name": "Grade 3 Infusion of Strength",
+          "EnglishName": "Grade 3 Infusion of Strength",
+          "Category": "消耗品",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 24262,
+          "Name": "Grade 3 Infusion of Dexterity",
+          "EnglishName": "Grade 3 Infusion of Dexterity",
+          "Category": "消耗品",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 24263,
+          "Name": "Grade 3 Infusion of Vitality",
+          "EnglishName": "Grade 3 Infusion of Vitality",
+          "Category": "消耗品",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 24264,
+          "Name": "Grade 3 Infusion of Intelligence",
+          "EnglishName": "Grade 3 Infusion of Intelligence",
+          "Category": "消耗品",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 24265,
+          "Name": "Grade 3 Infusion of Mind",
+          "EnglishName": "Grade 3 Infusion of Mind",
+          "Category": "消耗品",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 24336,
+          "Name": "Whisperfine Fleece",
+          "EnglishName": "Whisperfine Fleece",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55002",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 24527,
+          "Name": "Plush Pile",
+          "EnglishName": "Plush Pile",
+          "Category": "家具",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55002"
+          ]
+        },
+        {
+          "Id": 24804,
+          "Name": "Waterproof Cloth",
+          "EnglishName": "Waterproof Cloth",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-55002"
+          ]
+        },
+        {
+          "Id": 24903,
+          "Name": "Hedgehoglet",
+          "EnglishName": "Hedgehoglet",
+          "Category": "寵物",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55002",
+            "Teamcraft"
+          ]
+        }
+      ]
+    },
+    {
+      "Id": 55003,
+      "Name": "the Hidden Canals of Uznair",
+      "Count": 93,
+      "HistoricalOnly": [],
+      "Items": [
+        {
+          "Id": 8,
+          "Name": "Fire Crystal",
+          "EnglishName": "Fire Crystal",
+          "Category": "水晶",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 9,
+          "Name": "Ice Crystal",
+          "EnglishName": "Ice Crystal",
+          "Category": "水晶",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 10,
+          "Name": "Wind Crystal",
+          "EnglishName": "Wind Crystal",
+          "Category": "水晶",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 11,
+          "Name": "Earth Crystal",
+          "EnglishName": "Earth Crystal",
+          "Category": "水晶",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 12,
+          "Name": "Lightning Crystal",
+          "EnglishName": "Lightning Crystal",
+          "Category": "水晶",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 13,
+          "Name": "Water Crystal",
+          "EnglishName": "Water Crystal",
+          "Category": "水晶",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 14,
+          "Name": "Fire Cluster",
+          "EnglishName": "Fire Cluster",
+          "Category": "水晶",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 15,
+          "Name": "Ice Cluster",
+          "EnglishName": "Ice Cluster",
+          "Category": "水晶",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 16,
+          "Name": "Wind Cluster",
+          "EnglishName": "Wind Cluster",
+          "Category": "水晶",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 17,
+          "Name": "Earth Cluster",
+          "EnglishName": "Earth Cluster",
+          "Category": "水晶",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 18,
+          "Name": "Lightning Cluster",
+          "EnglishName": "Lightning Cluster",
+          "Category": "水晶",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 19,
+          "Name": "Water Cluster",
+          "EnglishName": "Water Cluster",
+          "Category": "水晶",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 5632,
+          "Name": "Piety Materia IV",
+          "EnglishName": "Piety Materia IV",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 5633,
+          "Name": "Piety Materia V",
+          "EnglishName": "Piety Materia V",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 5667,
+          "Name": "Heavens' Eye Materia IV",
+          "EnglishName": "Heavens' Eye Materia IV",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 5668,
+          "Name": "Heavens' Eye Materia V",
+          "EnglishName": "Heavens' Eye Materia V",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 5672,
+          "Name": "Savage Aim Materia IV",
+          "EnglishName": "Savage Aim Materia IV",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 5673,
+          "Name": "Savage Aim Materia V",
+          "EnglishName": "Savage Aim Materia V",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 5677,
+          "Name": "Savage Might Materia IV",
+          "EnglishName": "Savage Might Materia IV",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 5678,
+          "Name": "Savage Might Materia V",
+          "EnglishName": "Savage Might Materia V",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 5682,
+          "Name": "Battledance Materia IV",
+          "EnglishName": "Battledance Materia IV",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 5683,
+          "Name": "Battledance Materia V",
+          "EnglishName": "Battledance Materia V",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 5717,
+          "Name": "Quickarm Materia IV",
+          "EnglishName": "Quickarm Materia IV",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 5718,
+          "Name": "Quickarm Materia V",
+          "EnglishName": "Quickarm Materia V",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 5722,
+          "Name": "Quicktongue Materia IV",
+          "EnglishName": "Quicktongue Materia IV",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 5723,
+          "Name": "Quicktongue Materia V",
+          "EnglishName": "Quicktongue Materia V",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 17861,
+          "Name": "Navigator's Glory - The Theme of Limsa Lominsa Orchestrion Roll",
+          "EnglishName": "Navigator's Glory - The Theme of Limsa Lominsa Orchestrion Roll",
+          "Category": "樂譜",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55003",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 17862,
+          "Name": "Born of the Boughs - The Theme of Gridania Orchestrion Roll",
+          "EnglishName": "Born of the Boughs - The Theme of Gridania Orchestrion Roll",
+          "Category": "樂譜",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55003",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 17863,
+          "Name": "The Twin Faces of Fate - The Theme of Ul'dah Orchestrion Roll",
+          "EnglishName": "The Twin Faces of Fate - The Theme of Ul'dah Orchestrion Roll",
+          "Category": "樂譜",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55003",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 17978,
+          "Name": "Matanga Lamp",
+          "EnglishName": "Matanga Lamp",
+          "Category": "家具",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55003"
+          ]
+        },
+        {
+          "Id": 18011,
+          "Name": "Piety Materia VI",
+          "EnglishName": "Piety Materia VI",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 18018,
+          "Name": "Heavens' Eye Materia VI",
+          "EnglishName": "Heavens' Eye Materia VI",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 18019,
+          "Name": "Savage Aim Materia VI",
+          "EnglishName": "Savage Aim Materia VI",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 18020,
+          "Name": "Savage Might Materia VI",
+          "EnglishName": "Savage Might Materia VI",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 18021,
+          "Name": "Battledance Materia VI",
+          "EnglishName": "Battledance Materia VI",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 18028,
+          "Name": "Quickarm Materia VI",
+          "EnglishName": "Quickarm Materia VI",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 18029,
+          "Name": "Quicktongue Materia VI",
+          "EnglishName": "Quicktongue Materia VI",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 18030,
+          "Name": "Cracked Cluster",
+          "EnglishName": "Cracked Cluster",
+          "Category": "其他",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 19891,
+          "Name": "Grade 1 Reisui of Strength",
+          "EnglishName": "Grade 1 Reisui of Strength",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 19892,
+          "Name": "Grade 1 Reisui of Dexterity",
+          "EnglishName": "Grade 1 Reisui of Dexterity",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 19893,
+          "Name": "Grade 1 Reisui of Vitality",
+          "EnglishName": "Grade 1 Reisui of Vitality",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 19894,
+          "Name": "Grade 1 Reisui of Intelligence",
+          "EnglishName": "Grade 1 Reisui of Intelligence",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 19895,
+          "Name": "Grade 1 Reisui of Mind",
+          "EnglishName": "Grade 1 Reisui of Mind",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 19901,
+          "Name": "Enchanted Koppranickel Ink",
+          "EnglishName": "Enchanted Koppranickel Ink",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 19919,
+          "Name": "Muud Suud Horn",
+          "EnglishName": "Muud Suud Horn",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 19940,
+          "Name": "Koppranickel Ingot",
+          "EnglishName": "Koppranickel Ingot",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 20270,
+          "Name": "Nagxian Silk",
+          "EnglishName": "Nagxian Silk",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 20271,
+          "Name": "Ratanhia Leaves",
+          "EnglishName": "Ratanhia Leaves",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 20273,
+          "Name": "Nagxian Leather",
+          "EnglishName": "Nagxian Leather",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 20537,
+          "Name": "Wind-up Namazu",
+          "EnglishName": "Wind-up Namazu",
+          "Category": "寵物",
+          "Sources": [
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 20756,
+          "Name": "Eggplant Knight Flower Vase",
+          "EnglishName": "Eggplant Knight Flower Vase",
+          "Category": "家具",
+          "Sources": [
+            "Huiji-55003"
+          ]
+        },
+        {
+          "Id": 20757,
+          "Name": "Garlic Jester Flower Vase",
+          "EnglishName": "Garlic Jester Flower Vase",
+          "Category": "家具",
+          "Sources": [
+            "Huiji-55003"
+          ]
+        },
+        {
+          "Id": 20758,
+          "Name": "Mandragora Queen Flower Vase",
+          "EnglishName": "Mandragora Queen Flower Vase",
+          "Category": "家具",
+          "Sources": [
+            "Huiji-55003"
+          ]
+        },
+        {
+          "Id": 20759,
+          "Name": "Onion Prince Flower Vase",
+          "EnglishName": "Onion Prince Flower Vase",
+          "Category": "家具",
+          "Sources": [
+            "Huiji-55003"
+          ]
+        },
+        {
+          "Id": 20760,
+          "Name": "Tomato King Flower Vase",
+          "EnglishName": "Tomato King Flower Vase",
+          "Category": "家具",
+          "Sources": [
+            "Huiji-55003"
+          ]
+        },
+        {
+          "Id": 21060,
+          "Name": "Wind-up Matanga",
+          "EnglishName": "Wind-up Matanga",
+          "Category": "寵物",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55003",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 21205,
+          "Name": "Hannish Wool",
+          "EnglishName": "Hannish Wool",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 21206,
+          "Name": "Thavnairian Wool",
+          "EnglishName": "Thavnairian Wool",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 21280,
+          "Name": "Crimson Sunrise Orchestrion Roll",
+          "EnglishName": "Crimson Sunrise Orchestrion Roll",
+          "Category": "樂譜",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55003",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 21283,
+          "Name": "A Father's Pride Orchestrion Roll",
+          "EnglishName": "A Father's Pride Orchestrion Roll",
+          "Category": "樂譜",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55003",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 21922,
+          "Name": "The Gold Whisker",
+          "EnglishName": "The Gold Whisker",
+          "Category": "寵物",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55003"
+          ]
+        },
+        {
+          "Id": 22463,
+          "Name": "Holy Linen",
+          "EnglishName": "Holy Linen",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55003",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 22464,
+          "Name": "Ala Mhigan Weave",
+          "EnglishName": "Ala Mhigan Weave",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55003",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 22474,
+          "Name": "Crimson Sunset Orchestrion Roll",
+          "EnglishName": "Crimson Sunset Orchestrion Roll",
+          "Category": "樂譜",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55003",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 22476,
+          "Name": "A Mother's Pride Orchestrion Roll",
+          "EnglishName": "A Mother's Pride Orchestrion Roll",
+          "Category": "樂譜",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55003",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 23375,
+          "Name": "Cloth Cointe Quaint",
+          "EnglishName": "Cloth Cointe Quaint",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-55003",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 23376,
+          "Name": "Leather Cointe Quaint",
+          "EnglishName": "Leather Cointe Quaint",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-55003"
+          ]
+        },
+        {
+          "Id": 23878,
+          "Name": "Little Chef's Playset",
+          "EnglishName": "Little Chef's Playset",
+          "Category": "家具",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55003"
+          ]
+        },
+        {
+          "Id": 23897,
+          "Name": "Birdbath",
+          "EnglishName": "Birdbath",
+          "Category": "家具",
+          "Sources": [
+            "Huiji-55003"
+          ]
+        },
+        {
+          "Id": 23899,
+          "Name": "Brick Garden Circle",
+          "EnglishName": "Brick Garden Circle",
+          "Category": "家具",
+          "Sources": [
+            "Huiji-55003"
+          ]
+        },
+        {
+          "Id": 23901,
+          "Name": "Divine Chandelier",
+          "EnglishName": "Divine Chandelier",
+          "Category": "家具",
+          "Sources": [
+            "Huiji-55003"
+          ]
+        },
+        {
+          "Id": 24002,
+          "Name": "Capybara Pup",
+          "EnglishName": "Capybara Pup",
+          "Category": "寵物",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55003",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 24222,
+          "Name": "Ballroom Etiquette - Scholarly Certitude",
+          "EnglishName": "Ballroom Etiquette - Scholarly Certitude",
+          "Category": "外觀／動作",
+          "Sources": [
+            "Huiji-55003",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 24244,
+          "Name": "Procoptodon Skin",
+          "EnglishName": "Procoptodon Skin",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-55003"
+          ]
+        },
+        {
+          "Id": 24245,
+          "Name": "Gyr Abanian Carbon Rods",
+          "EnglishName": "Gyr Abanian Carbon Rods",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-55003"
+          ]
+        },
+        {
+          "Id": 24246,
+          "Name": "Tatara Iron Sand",
+          "EnglishName": "Tatara Iron Sand",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-55003"
+          ]
+        },
+        {
+          "Id": 24247,
+          "Name": "Stardust Cotton Yarn",
+          "EnglishName": "Stardust Cotton Yarn",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-55003"
+          ]
+        },
+        {
+          "Id": 24248,
+          "Name": "Gyr Abanian Wax",
+          "EnglishName": "Gyr Abanian Wax",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-55003"
+          ]
+        },
+        {
+          "Id": 24249,
+          "Name": "High-gloss Urushi",
+          "EnglishName": "High-gloss Urushi",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-55003"
+          ]
+        },
+        {
+          "Id": 24250,
+          "Name": "Chigusa Ingot",
+          "EnglishName": "Chigusa Ingot",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-55003"
+          ]
+        },
+        {
+          "Id": 24251,
+          "Name": "Evergleam Ingot",
+          "EnglishName": "Evergleam Ingot",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-55003"
+          ]
+        },
+        {
+          "Id": 24252,
+          "Name": "Urunday Lumber",
+          "EnglishName": "Urunday Lumber",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-55003"
+          ]
+        },
+        {
+          "Id": 24253,
+          "Name": "Procoptodon Leather",
+          "EnglishName": "Procoptodon Leather",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-55003"
+          ]
+        },
+        {
+          "Id": 24254,
+          "Name": "Stardust Cotton Cloth",
+          "EnglishName": "Stardust Cotton Cloth",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-55003"
+          ]
+        },
+        {
+          "Id": 24256,
+          "Name": "Grade 4 Reisui of Strength",
+          "EnglishName": "Grade 4 Reisui of Strength",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-55003"
+          ]
+        },
+        {
+          "Id": 24257,
+          "Name": "Grade 4 Reisui of Dexterity",
+          "EnglishName": "Grade 4 Reisui of Dexterity",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-55003"
+          ]
+        },
+        {
+          "Id": 24258,
+          "Name": "Grade 4 Reisui of Vitality",
+          "EnglishName": "Grade 4 Reisui of Vitality",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-55003"
+          ]
+        },
+        {
+          "Id": 24259,
+          "Name": "Grade 4 Reisui of Intelligence",
+          "EnglishName": "Grade 4 Reisui of Intelligence",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-55003"
+          ]
+        },
+        {
+          "Id": 24260,
+          "Name": "Grade 4 Reisui of Mind",
+          "EnglishName": "Grade 4 Reisui of Mind",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-55003"
+          ]
+        },
+        {
+          "Id": 24336,
+          "Name": "Whisperfine Fleece",
+          "EnglishName": "Whisperfine Fleece",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55003"
+          ]
+        },
+        {
+          "Id": 24527,
+          "Name": "Plush Pile",
+          "EnglishName": "Plush Pile",
+          "Category": "家具",
+          "Sources": [
+            "Huiji-55003"
+          ]
+        },
+        {
+          "Id": 24804,
+          "Name": "Waterproof Cloth",
+          "EnglishName": "Waterproof Cloth",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55003"
+          ]
+        },
+        {
+          "Id": 24903,
+          "Name": "Hedgehoglet",
+          "EnglishName": "Hedgehoglet",
+          "Category": "寵物",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55003",
+            "Teamcraft"
+          ]
+        }
+      ]
+    },
+    {
+      "Id": 55004,
+      "Name": "the Shifting Altars of Uznair",
+      "Count": 121,
+      "HistoricalOnly": [],
+      "Items": [
+        {
+          "Id": 8,
+          "Name": "Fire Crystal",
+          "EnglishName": "Fire Crystal",
+          "Category": "水晶",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02",
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 9,
+          "Name": "Ice Crystal",
+          "EnglishName": "Ice Crystal",
+          "Category": "水晶",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02",
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 10,
+          "Name": "Wind Crystal",
+          "EnglishName": "Wind Crystal",
+          "Category": "水晶",
+          "Sources": [
+            "Community-observed-2026-12-02",
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 11,
+          "Name": "Earth Crystal",
+          "EnglishName": "Earth Crystal",
+          "Category": "水晶",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02",
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 12,
+          "Name": "Lightning Crystal",
+          "EnglishName": "Lightning Crystal",
+          "Category": "水晶",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02",
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 13,
+          "Name": "Water Crystal",
+          "EnglishName": "Water Crystal",
+          "Category": "水晶",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02",
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 14,
+          "Name": "Fire Cluster",
+          "EnglishName": "Fire Cluster",
+          "Category": "水晶",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02",
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 15,
+          "Name": "Ice Cluster",
+          "EnglishName": "Ice Cluster",
+          "Category": "水晶",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02",
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 16,
+          "Name": "Wind Cluster",
+          "EnglishName": "Wind Cluster",
+          "Category": "水晶",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02",
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 17,
+          "Name": "Earth Cluster",
+          "EnglishName": "Earth Cluster",
+          "Category": "水晶",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02",
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 18,
+          "Name": "Lightning Cluster",
+          "EnglishName": "Lightning Cluster",
+          "Category": "水晶",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02",
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 19,
+          "Name": "Water Cluster",
+          "EnglishName": "Water Cluster",
+          "Category": "水晶",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02",
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 5632,
+          "Name": "Piety Materia IV",
+          "EnglishName": "Piety Materia IV",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 5633,
+          "Name": "Piety Materia V",
+          "EnglishName": "Piety Materia V",
+          "Category": "魔晶石",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02",
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 5667,
+          "Name": "Heavens' Eye Materia IV",
+          "EnglishName": "Heavens' Eye Materia IV",
+          "Category": "魔晶石",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02",
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 5668,
+          "Name": "Heavens' Eye Materia V",
+          "EnglishName": "Heavens' Eye Materia V",
+          "Category": "魔晶石",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02",
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 5672,
+          "Name": "Savage Aim Materia IV",
+          "EnglishName": "Savage Aim Materia IV",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 5673,
+          "Name": "Savage Aim Materia V",
+          "EnglishName": "Savage Aim Materia V",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 5677,
+          "Name": "Savage Might Materia IV",
+          "EnglishName": "Savage Might Materia IV",
+          "Category": "魔晶石",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02",
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 5678,
+          "Name": "Savage Might Materia V",
+          "EnglishName": "Savage Might Materia V",
+          "Category": "魔晶石",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02",
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 5682,
+          "Name": "Battledance Materia IV",
+          "EnglishName": "Battledance Materia IV",
+          "Category": "魔晶石",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02",
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 5683,
+          "Name": "Battledance Materia V",
+          "EnglishName": "Battledance Materia V",
+          "Category": "魔晶石",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02",
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 5687,
+          "Name": "Gatherer's Guerdon Materia IV",
+          "EnglishName": "Gatherer's Guerdon Materia IV",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 5693,
+          "Name": "Gatherer's Guile Materia V",
+          "EnglishName": "Gatherer's Guile Materia V",
+          "Category": "魔晶石",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02"
+          ]
+        },
+        {
+          "Id": 5697,
+          "Name": "Gatherer's Grasp Materia IV",
+          "EnglishName": "Gatherer's Grasp Materia IV",
+          "Category": "魔晶石",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02"
+          ]
+        },
+        {
+          "Id": 5698,
+          "Name": "Gatherer's Grasp Materia V",
+          "EnglishName": "Gatherer's Grasp Materia V",
+          "Category": "魔晶石",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02"
+          ]
+        },
+        {
+          "Id": 5702,
+          "Name": "Craftsman's Competence Materia IV",
+          "EnglishName": "Craftsman's Competence Materia IV",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 5703,
+          "Name": "Craftsman's Competence Materia V",
+          "EnglishName": "Craftsman's Competence Materia V",
+          "Category": "魔晶石",
+          "Sources": [
+            "Community-observed-2026-12-02"
+          ]
+        },
+        {
+          "Id": 5708,
+          "Name": "Craftsman's Cunning Materia V",
+          "EnglishName": "Craftsman's Cunning Materia V",
+          "Category": "魔晶石",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02",
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 5712,
+          "Name": "Craftsman's Command Materia IV",
+          "EnglishName": "Craftsman's Command Materia IV",
+          "Category": "魔晶石",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02"
+          ]
+        },
+        {
+          "Id": 5717,
+          "Name": "Quickarm Materia IV",
+          "EnglishName": "Quickarm Materia IV",
+          "Category": "魔晶石",
+          "Sources": [
+            "Community-observed-2026-12-02",
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 5718,
+          "Name": "Quickarm Materia V",
+          "EnglishName": "Quickarm Materia V",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 5722,
+          "Name": "Quicktongue Materia IV",
+          "EnglishName": "Quicktongue Materia IV",
+          "Category": "魔晶石",
+          "Sources": [
+            "Community-observed-2026-12-02",
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 5723,
+          "Name": "Quicktongue Materia V",
+          "EnglishName": "Quicktongue Materia V",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 17861,
+          "Name": "Navigator's Glory - The Theme of Limsa Lominsa Orchestrion Roll",
+          "EnglishName": "Navigator's Glory - The Theme of Limsa Lominsa Orchestrion Roll",
+          "Category": "樂譜",
+          "Sources": [
+            "Huiji-55004"
+          ]
+        },
+        {
+          "Id": 17862,
+          "Name": "Born of the Boughs - The Theme of Gridania Orchestrion Roll",
+          "EnglishName": "Born of the Boughs - The Theme of Gridania Orchestrion Roll",
+          "Category": "樂譜",
+          "Sources": [
+            "Huiji-55004"
+          ]
+        },
+        {
+          "Id": 17863,
+          "Name": "The Twin Faces of Fate - The Theme of Ul'dah Orchestrion Roll",
+          "EnglishName": "The Twin Faces of Fate - The Theme of Ul'dah Orchestrion Roll",
+          "Category": "樂譜",
+          "Sources": [
+            "Huiji-55004"
+          ]
+        },
+        {
+          "Id": 17978,
+          "Name": "Matanga Lamp",
+          "EnglishName": "Matanga Lamp",
+          "Category": "家具",
+          "Sources": [
+            "Huiji-55004"
+          ]
+        },
+        {
+          "Id": 18011,
+          "Name": "Piety Materia VI",
+          "EnglishName": "Piety Materia VI",
+          "Category": "魔晶石",
+          "Sources": [
+            "Community-observed-2026-12-02",
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 18018,
+          "Name": "Heavens' Eye Materia VI",
+          "EnglishName": "Heavens' Eye Materia VI",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 18019,
+          "Name": "Savage Aim Materia VI",
+          "EnglishName": "Savage Aim Materia VI",
+          "Category": "魔晶石",
+          "Sources": [
+            "Community-observed-2026-12-02",
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 18020,
+          "Name": "Savage Might Materia VI",
+          "EnglishName": "Savage Might Materia VI",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 18021,
+          "Name": "Battledance Materia VI",
+          "EnglishName": "Battledance Materia VI",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 18028,
+          "Name": "Quickarm Materia VI",
+          "EnglishName": "Quickarm Materia VI",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 18029,
+          "Name": "Quicktongue Materia VI",
+          "EnglishName": "Quicktongue Materia VI",
+          "Category": "魔晶石",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 18030,
+          "Name": "Cracked Cluster",
+          "EnglishName": "Cracked Cluster",
+          "Category": "其他",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02",
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 19770,
+          "Name": "Timeworn Thief's Map",
+          "EnglishName": "Timeworn Thief's Map",
+          "Category": "地圖",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02",
+            "Consolegameswiki",
+            "Huiji-55004",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 19882,
+          "Name": "Competent Craftsman's Tea",
+          "EnglishName": "Competent Craftsman's Tea",
+          "Category": "消耗品",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 19885,
+          "Name": "Potent Spiritbond Potion",
+          "EnglishName": "Potent Spiritbond Potion",
+          "Category": "消耗品",
+          "Sources": [
+            "Community-observed-2026-12-02"
+          ]
+        },
+        {
+          "Id": 19891,
+          "Name": "Grade 1 Reisui of Strength",
+          "EnglishName": "Grade 1 Reisui of Strength",
+          "Category": "素材",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02",
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 19892,
+          "Name": "Grade 1 Reisui of Dexterity",
+          "EnglishName": "Grade 1 Reisui of Dexterity",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 19893,
+          "Name": "Grade 1 Reisui of Vitality",
+          "EnglishName": "Grade 1 Reisui of Vitality",
+          "Category": "素材",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02",
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 19894,
+          "Name": "Grade 1 Reisui of Intelligence",
+          "EnglishName": "Grade 1 Reisui of Intelligence",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 19895,
+          "Name": "Grade 1 Reisui of Mind",
+          "EnglishName": "Grade 1 Reisui of Mind",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 19901,
+          "Name": "Enchanted Koppranickel Ink",
+          "EnglishName": "Enchanted Koppranickel Ink",
+          "Category": "素材",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02"
+          ]
+        },
+        {
+          "Id": 19903,
+          "Name": "Enchanted Palladium Ink",
+          "EnglishName": "Enchanted Palladium Ink",
+          "Category": "素材",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02"
+          ]
+        },
+        {
+          "Id": 19906,
+          "Name": "Beetle Glue",
+          "EnglishName": "Beetle Glue",
+          "Category": "素材",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02"
+          ]
+        },
+        {
+          "Id": 19920,
+          "Name": "Gazelle Horn",
+          "EnglishName": "Gazelle Horn",
+          "Category": "素材",
+          "Sources": [
+            "Community-observed-2026-12-02",
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 19924,
+          "Name": "Rhino Beetle Carapace",
+          "EnglishName": "Rhino Beetle Carapace",
+          "Category": "素材",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02",
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 19926,
+          "Name": "Larch Lumber",
+          "EnglishName": "Larch Lumber",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 19927,
+          "Name": "Persimmon Lumber",
+          "EnglishName": "Persimmon Lumber",
+          "Category": "素材",
+          "Sources": [
+            "Community-observed-2026-12-02"
+          ]
+        },
+        {
+          "Id": 19928,
+          "Name": "Zelkova Lumber",
+          "EnglishName": "Zelkova Lumber",
+          "Category": "素材",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02"
+          ]
+        },
+        {
+          "Id": 19938,
+          "Name": "Koppranickel Nugget",
+          "EnglishName": "Koppranickel Nugget",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 19940,
+          "Name": "Koppranickel Ingot",
+          "EnglishName": "Koppranickel Ingot",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 19942,
+          "Name": "Durium Nugget",
+          "EnglishName": "Durium Nugget",
+          "Category": "素材",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02"
+          ]
+        },
+        {
+          "Id": 19943,
+          "Name": "Oroshigane Ingot",
+          "EnglishName": "Oroshigane Ingot",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 19946,
+          "Name": "Palladium Nugget",
+          "EnglishName": "Palladium Nugget",
+          "Category": "素材",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02"
+          ]
+        },
+        {
+          "Id": 19963,
+          "Name": "Kyanite",
+          "EnglishName": "Kyanite",
+          "Category": "素材",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02"
+          ]
+        },
+        {
+          "Id": 19964,
+          "Name": "Star Spinel",
+          "EnglishName": "Star Spinel",
+          "Category": "素材",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02",
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 19967,
+          "Name": "Rhodonite",
+          "EnglishName": "Rhodonite",
+          "Category": "素材",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02"
+          ]
+        },
+        {
+          "Id": 19974,
+          "Name": "Bloodhempen Cloth",
+          "EnglishName": "Bloodhempen Cloth",
+          "Category": "素材",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02"
+          ]
+        },
+        {
+          "Id": 19977,
+          "Name": "Ruby Cotton Cloth",
+          "EnglishName": "Ruby Cotton Cloth",
+          "Category": "素材",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02"
+          ]
+        },
+        {
+          "Id": 19980,
+          "Name": "Kudzu Cloth",
+          "EnglishName": "Kudzu Cloth",
+          "Category": "素材",
+          "Sources": [
+            "Community-observed-2026-12-02",
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 19981,
+          "Name": "Kudzu Thread",
+          "EnglishName": "Kudzu Thread",
+          "Category": "素材",
+          "Sources": [
+            "Community-observed-2026-12-02",
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 19984,
+          "Name": "Worsted Yarn",
+          "EnglishName": "Worsted Yarn",
+          "Category": "素材",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02",
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 19993,
+          "Name": "Gagana Leather",
+          "EnglishName": "Gagana Leather",
+          "Category": "素材",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02"
+          ]
+        },
+        {
+          "Id": 19994,
+          "Name": "Gyuki Leather",
+          "EnglishName": "Gyuki Leather",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 19995,
+          "Name": "Tiger Leather",
+          "EnglishName": "Tiger Leather",
+          "Category": "素材",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02"
+          ]
+        },
+        {
+          "Id": 19996,
+          "Name": "Marid Leather",
+          "EnglishName": "Marid Leather",
+          "Category": "素材",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02"
+          ]
+        },
+        {
+          "Id": 19997,
+          "Name": "Gazelle Leather",
+          "EnglishName": "Gazelle Leather",
+          "Category": "素材",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02"
+          ]
+        },
+        {
+          "Id": 20008,
+          "Name": "Slate Whetstone",
+          "EnglishName": "Slate Whetstone",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki"
+          ]
+        },
+        {
+          "Id": 20756,
+          "Name": "Eggplant Knight Flower Vase",
+          "EnglishName": "Eggplant Knight Flower Vase",
+          "Category": "家具",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55004",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 20757,
+          "Name": "Garlic Jester Flower Vase",
+          "EnglishName": "Garlic Jester Flower Vase",
+          "Category": "家具",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55004",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 20758,
+          "Name": "Mandragora Queen Flower Vase",
+          "EnglishName": "Mandragora Queen Flower Vase",
+          "Category": "家具",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55004",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 20759,
+          "Name": "Onion Prince Flower Vase",
+          "EnglishName": "Onion Prince Flower Vase",
+          "Category": "家具",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55004",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 20760,
+          "Name": "Tomato King Flower Vase",
+          "EnglishName": "Tomato King Flower Vase",
+          "Category": "家具",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55004",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 21280,
+          "Name": "Crimson Sunrise Orchestrion Roll",
+          "EnglishName": "Crimson Sunrise Orchestrion Roll",
+          "Category": "樂譜",
+          "Sources": [
+            "Huiji-55004"
+          ]
+        },
+        {
+          "Id": 21283,
+          "Name": "A Father's Pride Orchestrion Roll",
+          "EnglishName": "A Father's Pride Orchestrion Roll",
+          "Category": "樂譜",
+          "Sources": [
+            "Huiji-55004"
+          ]
+        },
+        {
+          "Id": 21922,
+          "Name": "The Gold Whisker",
+          "EnglishName": "The Gold Whisker",
+          "Category": "寵物",
+          "Sources": [
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 22463,
+          "Name": "Holy Linen",
+          "EnglishName": "Holy Linen",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55004"
+          ]
+        },
+        {
+          "Id": 22464,
+          "Name": "Ala Mhigan Weave",
+          "EnglishName": "Ala Mhigan Weave",
+          "Category": "素材",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02",
+            "Consolegameswiki",
+            "Huiji-55004"
+          ]
+        },
+        {
+          "Id": 23375,
+          "Name": "Cloth Cointe Quaint",
+          "EnglishName": "Cloth Cointe Quaint",
+          "Category": "素材",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02",
+            "Huiji-55004"
+          ]
+        },
+        {
+          "Id": 23376,
+          "Name": "Leather Cointe Quaint",
+          "EnglishName": "Leather Cointe Quaint",
+          "Category": "素材",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02",
+            "Consolegameswiki",
+            "Huiji-55004"
+          ]
+        },
+        {
+          "Id": 23878,
+          "Name": "Little Chef's Playset",
+          "EnglishName": "Little Chef's Playset",
+          "Category": "家具",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55004",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 23897,
+          "Name": "Birdbath",
+          "EnglishName": "Birdbath",
+          "Category": "家具",
+          "Sources": [
+            "Huiji-55004",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 23899,
+          "Name": "Brick Garden Circle",
+          "EnglishName": "Brick Garden Circle",
+          "Category": "家具",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55004"
+          ]
+        },
+        {
+          "Id": 23901,
+          "Name": "Divine Chandelier",
+          "EnglishName": "Divine Chandelier",
+          "Category": "家具",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55004",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 24002,
+          "Name": "Capybara Pup",
+          "EnglishName": "Capybara Pup",
+          "Category": "寵物",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55004",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 24222,
+          "Name": "Ballroom Etiquette - Scholarly Certitude",
+          "EnglishName": "Ballroom Etiquette - Scholarly Certitude",
+          "Category": "外觀／動作",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02",
+            "Consolegameswiki",
+            "Huiji-55004",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 24244,
+          "Name": "Procoptodon Skin",
+          "EnglishName": "Procoptodon Skin",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-55004"
+          ]
+        },
+        {
+          "Id": 24245,
+          "Name": "Gyr Abanian Carbon Rods",
+          "EnglishName": "Gyr Abanian Carbon Rods",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55004"
+          ]
+        },
+        {
+          "Id": 24246,
+          "Name": "Tatara Iron Sand",
+          "EnglishName": "Tatara Iron Sand",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-55004"
+          ]
+        },
+        {
+          "Id": 24247,
+          "Name": "Stardust Cotton Yarn",
+          "EnglishName": "Stardust Cotton Yarn",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-55004"
+          ]
+        },
+        {
+          "Id": 24248,
+          "Name": "Gyr Abanian Wax",
+          "EnglishName": "Gyr Abanian Wax",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-55004"
+          ]
+        },
+        {
+          "Id": 24249,
+          "Name": "High-gloss Urushi",
+          "EnglishName": "High-gloss Urushi",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55004"
+          ]
+        },
+        {
+          "Id": 24250,
+          "Name": "Chigusa Ingot",
+          "EnglishName": "Chigusa Ingot",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-55004"
+          ]
+        },
+        {
+          "Id": 24251,
+          "Name": "Evergleam Ingot",
+          "EnglishName": "Evergleam Ingot",
+          "Category": "素材",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02",
+            "Huiji-55004"
+          ]
+        },
+        {
+          "Id": 24252,
+          "Name": "Urunday Lumber",
+          "EnglishName": "Urunday Lumber",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-55004"
+          ]
+        },
+        {
+          "Id": 24253,
+          "Name": "Procoptodon Leather",
+          "EnglishName": "Procoptodon Leather",
+          "Category": "素材",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02",
+            "Huiji-55004"
+          ]
+        },
+        {
+          "Id": 24254,
+          "Name": "Stardust Cotton Cloth",
+          "EnglishName": "Stardust Cotton Cloth",
+          "Category": "素材",
+          "Sources": [
+            "Huiji-55004"
+          ]
+        },
+        {
+          "Id": 24256,
+          "Name": "Grade 4 Reisui of Strength",
+          "EnglishName": "Grade 4 Reisui of Strength",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55004"
+          ]
+        },
+        {
+          "Id": 24257,
+          "Name": "Grade 4 Reisui of Dexterity",
+          "EnglishName": "Grade 4 Reisui of Dexterity",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55004"
+          ]
+        },
+        {
+          "Id": 24258,
+          "Name": "Grade 4 Reisui of Vitality",
+          "EnglishName": "Grade 4 Reisui of Vitality",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55004"
+          ]
+        },
+        {
+          "Id": 24259,
+          "Name": "Grade 4 Reisui of Intelligence",
+          "EnglishName": "Grade 4 Reisui of Intelligence",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55004"
+          ]
+        },
+        {
+          "Id": 24260,
+          "Name": "Grade 4 Reisui of Mind",
+          "EnglishName": "Grade 4 Reisui of Mind",
+          "Category": "素材",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55004"
+          ]
+        },
+        {
+          "Id": 24263,
+          "Name": "Grade 3 Infusion of Vitality",
+          "EnglishName": "Grade 3 Infusion of Vitality",
+          "Category": "消耗品",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02"
+          ]
+        },
+        {
+          "Id": 24264,
+          "Name": "Grade 3 Infusion of Intelligence",
+          "EnglishName": "Grade 3 Infusion of Intelligence",
+          "Category": "消耗品",
+          "Sources": [
+            "Community-observed-2026-12-02"
+          ]
+        },
+        {
+          "Id": 24336,
+          "Name": "Whisperfine Fleece",
+          "EnglishName": "Whisperfine Fleece",
+          "Category": "素材",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02",
+            "Consolegameswiki",
+            "Huiji-55004",
+            "Teamcraft"
+          ]
+        },
+        {
+          "Id": 24527,
+          "Name": "Plush Pile",
+          "EnglishName": "Plush Pile",
+          "Category": "家具",
+          "Sources": [
+            "Huiji-55004"
+          ]
+        },
+        {
+          "Id": 24804,
+          "Name": "Waterproof Cloth",
+          "EnglishName": "Waterproof Cloth",
+          "Category": "素材",
+          "Sources": [
+            "Community-observed-2026-10-15",
+            "Community-observed-2026-12-02",
+            "Consolegameswiki",
+            "Huiji-55004"
+          ]
+        },
+        {
+          "Id": 24903,
+          "Name": "Hedgehoglet",
+          "EnglishName": "Hedgehoglet",
+          "Category": "寵物",
+          "Sources": [
+            "Consolegameswiki",
+            "Huiji-55004",
+            "Teamcraft"
+          ]
+        }
+      ]
+    }
+  ]
+}

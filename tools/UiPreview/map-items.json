@@ -1,0 +1,137 @@
+[
+  {
+    "Id": 6688,
+    "Name": "Timeworn Leather Map",
+    "Rank": 1
+  },
+  {
+    "Id": 6689,
+    "Name": "Timeworn Goatskin Map",
+    "Rank": 2
+  },
+  {
+    "Id": 6690,
+    "Name": "Timeworn Toadskin Map",
+    "Rank": 3
+  },
+  {
+    "Id": 6691,
+    "Name": "Timeworn Boarskin Map",
+    "Rank": 4
+  },
+  {
+    "Id": 6692,
+    "Name": "Timeworn Peisteskin Map",
+    "Rank": 5
+  },
+  {
+    "Id": 7884,
+    "Name": "Mysterious Map",
+    "Rank": 6
+  },
+  {
+    "Id": 8156,
+    "Name": "Unhidden Leather Map",
+    "Rank": 7
+  },
+  {
+    "Id": 9900,
+    "Name": "Thorne Dynasty Map",
+    "Rank": 8
+  },
+  {
+    "Id": 12241,
+    "Name": "Timeworn Archaeoskin Map",
+    "Rank": 9
+  },
+  {
+    "Id": 12242,
+    "Name": "Timeworn Wyvernskin Map",
+    "Rank": 10
+  },
+  {
+    "Id": 12243,
+    "Name": "Timeworn Dragonskin Map",
+    "Rank": 11
+  },
+  {
+    "Id": 17835,
+    "Name": "Timeworn Gaganaskin Map",
+    "Rank": 12
+  },
+  {
+    "Id": 17836,
+    "Name": "Timeworn Gazelleskin Map",
+    "Rank": 13
+  },
+  {
+    "Id": 19770,
+    "Name": "Timeworn Thief's Map",
+    "Rank": 14
+  },
+  {
+    "Id": 24794,
+    "Name": "Seemingly Special Timeworn Map",
+    "Rank": 16
+  },
+  {
+    "Id": 26744,
+    "Name": "Timeworn Gliderskin Map",
+    "Rank": 17
+  },
+  {
+    "Id": 26745,
+    "Name": "Timeworn Zonureskin Map",
+    "Rank": 18
+  },
+  {
+    "Id": 33328,
+    "Name": "Ostensibly Special Timeworn Map",
+    "Rank": 0
+  },
+  {
+    "Id": 36611,
+    "Name": "Timeworn Saigaskin Map",
+    "Rank": 21
+  },
+  {
+    "Id": 36612,
+    "Name": "Timeworn Kumbhiraskin Map",
+    "Rank": 22
+  },
+  {
+    "Id": 39591,
+    "Name": "Timeworn Ophiotauroskin Map",
+    "Rank": 24
+  },
+  {
+    "Id": 39593,
+    "Name": "Potentially Special Timeworn Map",
+    "Rank": 25
+  },
+  {
+    "Id": 39918,
+    "Name": "Conceivably Special Timeworn Map",
+    "Rank": 26
+  },
+  {
+    "Id": 43556,
+    "Name": "Timeworn Loboskin Map",
+    "Rank": 27
+  },
+  {
+    "Id": 43557,
+    "Name": "Timeworn Br'aaxskin Map",
+    "Rank": 28
+  },
+  {
+    "Id": 44349,
+    "Name": "Presumably Special Timeworn Map",
+    "Rank": 29
+  },
+  {
+    "Id": 46185,
+    "Name": "Timeworn Gargantuaskin Map",
+    "Rank": 30
+  }
+]
